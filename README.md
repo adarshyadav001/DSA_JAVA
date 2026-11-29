@@ -139,4 +139,12 @@ My LeetCode solutions — synced automatically by LeetSync
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3934-smallest-unique-subarray) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
