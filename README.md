@@ -57,6 +57,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adarshyadav001/DSA_JAVA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0877-stone-game](https://github.com/adarshyadav001/DSA_JAVA/tree/master/0877-stone-game) |
+| [1201-ugly-number-iii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3360-stone-removal-game) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -100,6 +101,7 @@ My LeetCode solutions — synced automatically by LeetSync
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3934-smallest-unique-subarray) |
 ## Simulation
@@ -150,4 +152,28 @@ My LeetCode solutions — synced automatically by LeetSync
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2076-process-restricted-friend-requests) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
