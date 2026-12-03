@@ -156,6 +156,7 @@ My LeetCode solutions — synced automatically by LeetSync
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2076-process-restricted-friend-requests) |
 ## Combinatorics
 |  |
@@ -185,8 +186,18 @@ My LeetCode solutions — synced automatically by LeetSync
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
