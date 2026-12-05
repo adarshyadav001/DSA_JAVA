@@ -54,6 +54,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [1202-smallest-string-with-swaps](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3884-first-matching-character-from-both-ends](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
@@ -102,6 +103,7 @@ My LeetCode solutions — synced automatically by LeetSync
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
