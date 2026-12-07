@@ -52,6 +52,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | ------- |
 | [0242-valid-anagram](https://github.com/adarshyadav001/DSA_JAVA/tree/master/0242-valid-anagram) |
 | [1202-smallest-string-with-swaps](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1202-smallest-string-with-swaps) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -73,6 +74,7 @@ My LeetCode solutions — synced automatically by LeetSync
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/adarshyadav001/DSA_JAVA/tree/master/0877-stone-game) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3857-minimum-cost-to-split-into-ones) |
@@ -124,6 +126,7 @@ My LeetCode solutions — synced automatically by LeetSync
 ## Greedy
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
