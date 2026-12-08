@@ -16,6 +16,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [1357-apply-discount-every-n-orders](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [2256-minimum-average-difference](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2256-minimum-average-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -143,6 +144,7 @@ My LeetCode solutions — synced automatically by LeetSync
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2256-minimum-average-difference) |
 ## Rolling Hash
 |  |
 | ------- |
