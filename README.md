@@ -17,6 +17,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2256-minimum-average-difference](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -33,6 +34,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [0242-valid-anagram](https://github.com/adarshyadav001/DSA_JAVA/tree/master/0242-valid-anagram) |
 | [1202-smallest-string-with-swaps](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2295-replace-elements-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2747-count-zero-request-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3934-smallest-unique-subarray](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3934-smallest-unique-subarray) |
@@ -118,6 +120,7 @@ My LeetCode solutions — synced automatically by LeetSync
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [2295-replace-elements-in-an-array](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Ordered Set
