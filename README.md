@@ -68,6 +68,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [0009-palindrome-number](https://github.com/adarshyadav001/DSA_JAVA/tree/master/0009-palindrome-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adarshyadav001/DSA_JAVA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/adarshyadav001/DSA_JAVA/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -201,11 +202,13 @@ My LeetCode solutions — synced automatically by LeetSync
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adarshyadav001/DSA_JAVA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Topological Sort
@@ -220,4 +223,8 @@ My LeetCode solutions — synced automatically by LeetSync
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
