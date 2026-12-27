@@ -65,6 +65,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -80,6 +81,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3857-minimum-cost-to-split-into-ones) |
+| [3894-traffic-signal-color](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -131,6 +133,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [3360-stone-removal-game](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3894-traffic-signal-color) |
 ## Ordered Set
 |  |
 | ------- |
