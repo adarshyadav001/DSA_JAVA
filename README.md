@@ -24,6 +24,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -38,6 +39,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [2295-replace-elements-in-an-array](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2295-replace-elements-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2747-count-zero-request-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3842-toggle-light-bulbs](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3934-smallest-unique-subarray) |
 ## Sorting
 |  |
@@ -51,6 +53,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [2747-count-zero-request-servers](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## String
 |  |
@@ -127,6 +130,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [2295-replace-elements-in-an-array](https://github.com/adarshyadav001/DSA_JAVA/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/adarshyadav001/DSA_JAVA/tree/master/3842-toggle-light-bulbs) |
 ## Ordered Set
 |  |
 | ------- |
